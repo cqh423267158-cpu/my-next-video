@@ -1,0 +1,235 @@
+.mc-scene {
+  color: var(--text);
+}
+
+.mc-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(420px, 0.9fr);
+  gap: var(--space-8);
+  align-items: stretch;
+  padding-top: var(--space-7);
+}
+
+.mc-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  justify-content: center;
+}
+
+.mc-title {
+  margin: 0;
+  font-size: var(--t-display-2);
+  line-height: 1.02;
+  max-width: 14ch;
+  text-wrap: balance;
+}
+
+.mc-desc {
+  margin: 0;
+  font-size: var(--t-body);
+  color: var(--text-2);
+  line-height: 1.6;
+  max-width: 42ch;
+}
+
+/* Map */
+.mc-map {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  justify-content: center;
+}
+
+.mc-map-shell {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.mc-map-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  width: 100%;
+  max-width: 320px;
+}
+
+.mc-node {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid rgba(77, 210, 255, 0.35);
+  background: rgba(77, 210, 255, 0.06);
+  text-align: center;
+}
+
+.mc-node-label {
+  font-family: var(--font-display-cn);
+  font-size: var(--t-body);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.mc-rail {
+  width: 2px;
+  height: 40px;
+  background: linear-gradient(180deg, transparent, var(--accent), transparent);
+}
+
+.mc-map-caption {
+  color: var(--text-mute);
+  text-align: center;
+}
+
+/* Center layouts */
+.mc-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  padding-top: var(--space-7);
+  text-align: center;
+}
+
+.mc-narrow-title {
+  margin: 0;
+  font-size: var(--t-display-2);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.mc-accent {
+  color: var(--accent);
+}
+
+.mc-narrow-note {
+  font-size: var(--t-body);
+  color: var(--text-2);
+  line-height: 1.6;
+}
+
+.mc-narrow-visual {
+  padding: var(--space-6);
+  margin-top: var(--space-3);
+}
+
+.mc-fascia-shell {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.mc-fascia-layer {
+  width: 80%;
+  height: 40px;
+  background: var(--surface-3);
+  border: 1px solid rgba(120, 200, 255, 0.20);
+}
+
+.mc-fascia-gap {
+  width: 80%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(77, 210, 255, 0.08);
+  border: 1px dashed rgba(77, 210, 255, 0.35);
+}
+
+.mc-fascia-label {
+  color: var(--accent);
+}
+
+.mc-nerve-through {
+  position: absolute;
+  left: 50%;
+  top: 20%;
+  width: 3px;
+  height: 60%;
+  background: var(--accent);
+  transform: translateX(-50%);
+  box-shadow: 0 0 14px rgba(77, 210, 255, 0.30);
+}
+
+/* Triggers */
+.mc-triggers {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  width: 100%;
+  max-width: 1100px;
+  margin-top: var(--space-3);
+}
+
+.mc-trigger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+}
+
+.mc-trigger-icon {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.mc-trigger-name {
+  font-family: var(--font-display-cn);
+  font-size: var(--t-h2);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.mc-trigger-desc {
+  font-size: 16px;
+  color: var(--text-2);
+  line-height: 1.5;
+}
+
+.mc-arrow-flow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-family: var(--font-mono);
+  font-size: var(--t-body);
+  color: var(--text-2);
+  margin-top: var(--space-4);
+}
+
+.mc-arrow {
+  color: var(--accent);
+  font-size: 20px;
+}
+
+/* End */
+.mc-end-title {
+  margin: 0;
+  font-size: var(--t-display-1);
+  line-height: 0.95;
+  color: var(--accent);
+}
+
+.mc-end-body {
+  margin: 0;
+  font-size: var(--t-body);
+  color: var(--text-2);
+  line-height: 1.6;
+  max-width: 52ch;
+}

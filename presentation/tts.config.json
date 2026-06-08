@@ -1,0 +1,22 @@
+{
+  "_comment": "TTS 配置 — IndexTTS 2.0 云端合成",
+  "provider": "index-tts-cloud",
+  "voice": {
+    "refAudioPath": "C:/Users/yang/Desktop/导出/0603/0603.MP3",
+    "promptText": "我是崔医生,今天门诊上来了一位六十五岁的大娘,膝关节滑膜炎.",
+    "promptLang": "zh",
+    "textLang": "zh"
+  },
+  "cloud": {
+    "_comment": "合成在 AutoDL 云端执行，本地只做打包和下载",
+    "autoDlProject": "index-tts",
+    "batchScript": "batch_synthesize.py",
+    "inputDir": "~/index-tts/batch-input",
+    "outputDir": "~/index-tts/batch-output/audio"
+  },
+  "local": {
+    "audioOutputDir": "./public/audio",
+    "segmentsPath": "./audio-segments.json",
+    "timelinePath": "./audio-timeline.csv"
+  }
+}

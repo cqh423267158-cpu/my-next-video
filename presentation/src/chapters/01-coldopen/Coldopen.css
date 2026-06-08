@@ -1,0 +1,216 @@
+.co-scene {
+  color: var(--text);
+}
+
+.co-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(420px, 0.9fr);
+  gap: var(--space-8);
+  align-items: stretch;
+  padding-top: var(--space-7);
+}
+
+.co-grid-step2,
+.co-grid-step3 {
+  grid-template-columns: minmax(440px, 1fr) minmax(0, 1fr);
+}
+
+.co-copy,
+.co-reveal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  justify-content: center;
+}
+
+.co-title {
+  margin: 0;
+  font-size: var(--t-display-2);
+  line-height: 1.02;
+  max-width: 12ch;
+  text-wrap: balance;
+}
+
+.co-summary {
+  margin: 0;
+  max-width: 42ch;
+  color: var(--text-2);
+  font-size: var(--t-body);
+  line-height: 1.65;
+}
+
+.co-image-card,
+.co-trap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-height: 0;
+  padding: var(--space-5);
+  background: linear-gradient(180deg, rgba(13, 24, 43, 0.92), rgba(10, 18, 36, 0.94));
+}
+
+.co-image-shell {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid rgba(77, 210, 255, 0.18);
+  background:
+    linear-gradient(180deg, rgba(13, 27, 48, 0.78), rgba(8, 13, 28, 0.92)),
+    radial-gradient(circle at 18% 20%, rgba(77, 210, 255, 0.12), transparent 36%);
+}
+
+.co-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.co-image-pain,
+.co-image-question {
+  filter: grayscale(1) contrast(1.02) brightness(0.88);
+}
+
+.co-image-shell-anatomy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+}
+
+.co-image-anatomy {
+  object-fit: contain;
+  max-width: 100%;
+  max-height: 100%;
+  filter: grayscale(1) contrast(1.08) brightness(0.96);
+}
+
+.co-caption {
+  color: var(--text-mute);
+}
+
+.co-hotspot {
+  position: absolute;
+  border: 2px dashed var(--accent);
+  box-shadow: 0 0 0 10px rgba(77, 210, 255, 0.06);
+}
+
+.co-hotspot-upper {
+  inset: 14% auto auto 54%;
+  width: 28%;
+  height: 23%;
+}
+
+.co-hotspot-lateral {
+  inset: auto auto 17% 55%;
+  width: 26%;
+  height: 20%;
+}
+
+.co-question-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: var(--space-5) var(--space-5) auto auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: flex-end;
+}
+
+.co-question-label {
+  padding: 6px 10px;
+  background: rgba(10, 18, 36, 0.85);
+}
+
+.co-question-text {
+  font-family: var(--font-display-cn);
+  font-size: clamp(3rem, 6vw, 5.2rem);
+  line-height: 0.95;
+  color: var(--accent);
+  text-shadow: 0 0 28px rgba(77, 210, 255, 0.28);
+}
+
+.co-trap {
+  justify-content: center;
+}
+
+.co-trap-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: var(--space-3);
+  color: var(--text);
+  font-size: var(--t-body);
+  line-height: 1.55;
+}
+
+.co-trap-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.co-tag {
+  padding: 10px 14px;
+  border: 1px dashed rgba(77, 210, 255, 0.42);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(77, 210, 255, 0.06);
+}
+
+.co-reveal-title {
+  margin: 0;
+  font-size: clamp(3.3rem, 6vw, 5.8rem);
+  line-height: 0.94;
+  text-wrap: balance;
+  color: var(--accent);
+}
+
+.co-quote {
+  max-width: 19ch;
+}
+
+.co-quote-accent {
+  color: var(--accent);
+}
+
+.co-anatomy-card {
+  justify-content: space-between;
+}
+
+.co-anatomy-rail {
+  position: absolute;
+  inset: 9% 14% 11% auto;
+  width: 2px;
+  background:
+    linear-gradient(180deg, transparent, rgba(77, 210, 255, 0.85) 12%, rgba(77, 210, 255, 0.85) 88%, transparent);
+}
+
+.co-anatomy-node {
+  position: absolute;
+  right: calc(14% - 6px);
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  background: rgba(10, 18, 36, 0.92);
+  box-shadow: 0 0 0 8px rgba(77, 210, 255, 0.08);
+}
+
+.co-anatomy-node-top {
+  top: 16%;
+}
+
+.co-anatomy-node-mid {
+  top: 40%;
+}
+
+.co-anatomy-node-low {
+  top: 68%;
+}

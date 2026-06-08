@@ -1,0 +1,6 @@
+presentation/node_modules/
+presentation/dist/
+presentation/logs/
+presentation/public/audio/
+presentation/audio-segments.json
+presentation/audio-timeline.csv

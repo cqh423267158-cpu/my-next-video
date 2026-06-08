@@ -1,0 +1,184 @@
+.cl-scene {
+  color: var(--text);
+}
+
+.cl-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  padding-top: var(--space-7);
+  text-align: center;
+}
+
+.cl-accent {
+  color: var(--accent);
+}
+
+/* Step 0 — Trap */
+.cl-trap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-8) var(--space-7);
+  max-width: 800px;
+  background:
+    linear-gradient(180deg, rgba(13, 27, 48, 0.90), rgba(10, 18, 36, 0.95)),
+    radial-gradient(circle at 50% 30%, rgba(77, 210, 255, 0.08), transparent 55%);
+  border: 1px solid rgba(77, 210, 255, 0.25);
+}
+
+.cl-trap-label {
+  padding: 6px 14px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.cl-trap-text {
+  margin: 0;
+  font-size: var(--t-h2);
+  line-height: 1.4;
+  max-width: 22ch;
+}
+
+.cl-trap-text strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+/* Step 1 — Reveal */
+.cl-reveal-title {
+  margin: 0;
+  font-size: var(--t-display-2);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.cl-reveal-detail {
+  font-size: var(--t-body);
+  color: var(--text-2);
+  line-height: 1.6;
+}
+
+.cl-reveal-result {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--t-body);
+  color: var(--text);
+  margin-top: var(--space-2);
+}
+
+/* Step 2 — Gold */
+.cl-gold-title {
+  margin: 0;
+  font-size: var(--t-display-1);
+  line-height: 0.95;
+  text-wrap: balance;
+}
+
+.cl-gold-sub {
+  font-size: var(--t-h2);
+  color: var(--text-2);
+  line-height: 1.3;
+}
+
+.cl-gold-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  margin-top: var(--space-3);
+}
+
+.cl-gold-tag {
+  padding: 10px 16px;
+  border: 1px dashed rgba(77, 210, 255, 0.42);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(77, 210, 255, 0.06);
+}
+
+/* Step 3 — Remind */
+.cl-remind {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-8) var(--space-7);
+  max-width: 800px;
+  border: 1px solid rgba(77, 210, 255, 0.35);
+  background:
+    linear-gradient(180deg, rgba(13, 27, 48, 0.92), rgba(10, 18, 36, 0.96)),
+    radial-gradient(circle at 50% 40%, rgba(77, 210, 255, 0.10), transparent 50%);
+}
+
+.cl-remind-label {
+  padding: 6px 14px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.cl-remind-quote {
+  max-width: 14ch;
+  text-align: center;
+  border-left: 0;
+  padding: 0;
+  font-size: var(--t-h1);
+}
+
+.cl-remind-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  margin-top: var(--space-3);
+}
+
+.cl-remind-item {
+  padding: 8px 14px;
+  border: 1px solid var(--rule);
+  font-size: var(--t-body);
+  color: var(--text-2);
+}
+
+/* Step 4 — End */
+.cl-end-title {
+  font-family: var(--font-display-cn);
+  font-size: var(--t-display-2);
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.05;
+}
+
+.cl-end-sub {
+  font-size: var(--t-body);
+  color: var(--text-2);
+  line-height: 1.6;
+}
+
+.cl-end-cta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.cl-cta-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--t-body);
+  color: var(--text);
+}
+
+.cl-cta-icon {
+  font-size: 22px;
+  line-height: 1;
+}

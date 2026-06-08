@@ -1,0 +1,7 @@
+{
+  "_comment": "IndexTTS 2.0 云端合成配置。修改后无需重启服务，batch_synthesize.py 每次都会重新读取。",
+  "refAudioPath": "./reference/崔医生.wav",
+  "outputDir": "./batch-output/audio",
+  "checkpointsDir": "./checkpoints",
+  "useFp16": true
+}
